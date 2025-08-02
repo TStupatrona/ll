@@ -1,0 +1,1 @@
+([('main', '/Users/seb.lopxz/Desktop/?/dist/main', 'EXECUTABLE')],)
